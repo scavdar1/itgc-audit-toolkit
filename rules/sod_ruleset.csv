@@ -1,0 +1,9 @@
+rule_id,process,function_a,tcodes_a,function_b,tcodes_b,risk_level,risk_description
+SOD-01,Procure to Pay,Maintain vendor master data,FK01|FK02|XK01|XK02,Execute payment run,F110,High,A user could create a fictitious vendor and pay it.
+SOD-02,Procure to Pay,Create purchase order,ME21N|ME22N,Post goods receipt,MIGO,Medium,A user could order goods and confirm receipt of goods that never arrived.
+SOD-03,Procure to Pay,Create purchase order,ME21N|ME22N,Post vendor invoice,MIRO|FB60,High,A user could raise a purchase order and approve the matching invoice for payment.
+SOD-04,Procure to Pay,Post vendor invoice,MIRO|FB60,Execute payment run,F110,High,A user could enter an invoice and pay it without independent review.
+SOD-05,Order to Cash,Maintain customer master data,FD01|FD02|XD01|XD02,Post incoming payment / credit memo,F-28|FB75,Medium,A user could change customer data and hide receivables with credit memos.
+SOD-06,Hire to Retire,Maintain employee master data,PA30|PA40,Run payroll,PC00_M99_CALC|PC00_M99_CIPE,High,A user could create a ghost employee and pay them through payroll.
+SOD-07,Basis / Security,Maintain users,SU01|SU10,Maintain roles,PFCG,High,A user could create a role with any access and assign it to themselves or others.
+SOD-08,General Ledger,Post journal entries,FB50|F-02,Open / close posting periods,OB52,Medium,A user could post entries into a closed period after period end.
