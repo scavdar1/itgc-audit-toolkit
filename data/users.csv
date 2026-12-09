@@ -1,0 +1,65 @@
+BNAME,FULL_NAME,USTYP,DEPARTMENT,GLTGB,TRDAT,UFLAG
+VFISCHER,Vera Fischer,A,Accounts Payable,9999-12-31,2026-11-24,64
+HKAYA,Hakan Kaya,A,Human Resources,9999-12-31,2026-11-10,0
+ZZIMMERMANN,Zeynep Zimmermann,A,Accounts Payable,9999-12-31,2026-11-30,0
+AWEBER,Anna Weber,A,Procurement,9999-12-31,2026-11-23,0
+USCHMIDT,Ute Schmidt,A,General Ledger,9999-12-31,2026-11-09,0
+VZIMMERMANN,Vera Zimmermann,A,Accounts Receivable,9999-12-31,2026-11-17,0
+THOFFMANN,Tobias Hoffmann,A,IT,9999-12-31,2026-11-07,0
+LWAGNER,Lea Wagner,A,Human Resources,9999-12-31,2026-11-21,0
+IKAYA,Ines Kaya,A,Procurement,9999-12-31,2026-11-28,0
+CKLEIN,Clara Klein,A,Accounts Payable,9999-12-31,2026-11-20,0
+UHOFFMANN,Ute Hoffmann,A,IT,9999-12-31,2026-08-02,0
+OZIMMERMANN,Ozan Zimmermann,A,Accounts Payable,9999-12-31,2026-11-29,0
+SKOCH,Sara Koch,A,IT,9999-12-31,2026-11-13,0
+GWEBER,Greta Weber,A,Accounts Payable,9999-12-31,,0
+JWEBER,Jonas Weber,A,IT,9999-12-31,2026-11-28,0
+MHOFFMANN,Mara Hoffmann,A,Accounts Receivable,9999-12-31,2026-11-26,0
+LCELIK,Lukas Celik,A,Procurement,9999-12-31,2026-11-09,0
+SWEBER,Selin Weber,A,General Ledger,9999-12-31,2026-11-14,0
+ZDEMIR,Zeynep Demir,A,Procurement,9999-12-31,2026-11-19,0
+IZIMMERMANN,Ines Zimmermann,A,Procurement,9999-12-31,2026-11-07,0
+MYILMAZ,Moritz Yilmaz,A,Procurement,9999-12-31,2026-11-06,0
+KKLEIN,Katja Klein,A,Warehouse,9999-12-31,2026-11-25,0
+SRICHTER,Selin Richter,A,Procurement,9999-12-31,2026-11-19,0
+JNEUMANN,Jan Neumann,A,Procurement,9999-12-31,2026-11-27,0
+HZIMMERMANN,Hakan Zimmermann,A,General Ledger,9999-12-31,2026-07-16,0
+TWOLF,Tobias Wolf,A,General Ledger,9999-12-31,2026-11-20,0
+HKAYA2,Hakan Kaya,A,General Ledger,9999-12-31,2026-11-29,0
+MYILMAZ2,Moritz Yilmaz,A,IT,9999-12-31,2026-11-27,0
+VWAGNER,Vera Wagner,A,IT,9999-12-31,2026-11-12,0
+CKLEIN2,Clara Klein,A,Accounts Receivable,9999-12-31,2026-11-15,0
+IZIMMERMAN2,Ines Zimmermann,A,IT,9999-12-31,2026-11-10,0
+ZFISCHER,Zeynep Fischer,A,Human Resources,9999-12-31,2025-11-27,0
+VRICHTER,Vera Richter,A,Accounts Payable,9999-12-31,2026-11-18,0
+FNEUMANN,Felix Neumann,A,Accounts Payable,9999-12-31,2026-11-15,0
+MWAGNER,Moritz Wagner,A,General Ledger,9999-12-31,2026-11-11,0
+JBRAUN,Jonas Braun,A,General Ledger,9999-12-31,2026-11-27,0
+LWAGNER2,Lukas Wagner,A,General Ledger,9999-12-31,2026-11-12,0
+KARSLAN,Katja Arslan,A,Accounts Payable,9999-12-31,2026-11-20,0
+JKOCH,Jan Koch,A,Procurement,9999-12-31,2026-11-24,0
+JWEBER2,Jan Weber,A,Accounts Payable,9999-12-31,2026-11-29,0
+MZIMMERMANN,Moritz Zimmermann,A,IT,9999-12-31,2026-11-27,0
+WARSLAN,Wolf Arslan,A,General Ledger,9999-12-31,2026-11-23,0
+RWOLF,Ralf Wolf,A,Procurement,9999-12-31,2026-11-09,0
+JKLEIN,Jonas Klein,A,Human Resources,9999-12-31,2026-11-17,0
+JBRAUN2,Jan Braun,A,Accounts Receivable,9999-12-31,2026-11-24,0
+HWEBER,Hakan Weber,A,Warehouse,9999-12-31,2026-11-13,0
+SDEMIR,Sara Demir,A,General Ledger,9999-12-31,2026-12-01,0
+CYILMAZ,Clara Yilmaz,A,Procurement,9999-12-31,2026-11-30,0
+HRICHTER,Hanna Richter,A,Accounts Payable,9999-12-31,2026-05-16,0
+WARSLAN2,Wolf Arslan,A,Procurement,9999-12-31,2026-11-08,0
+SARSLAN,Selin Arslan,A,Procurement,9999-12-31,2026-04-28,0
+NBECKER,Niklas Becker,A,Accounts Payable,9999-12-31,2026-11-10,0
+NCELIK,Niklas Celik,A,Accounts Receivable,9999-12-31,2026-11-17,0
+HYILMAZ,Hanna Yilmaz,A,Human Resources,9999-12-31,2026-11-30,0
+MRICHTER,Mara Richter,A,IT,9999-12-31,2026-03-05,0
+GBECKER,Greta Becker,A,General Ledger,9999-12-31,2026-11-27,0
+NWAGNER,Niklas Wagner,A,Warehouse,9999-12-31,2026-11-24,0
+HWEBER2,Hanna Weber,A,Accounts Receivable,9999-12-31,2026-11-30,0
+VZIMMERMAN2,Vera Zimmermann,A,IT,9999-12-31,2026-11-29,0
+SDEMIR2,Selin Demir,A,Procurement,9999-12-31,2026-11-16,0
+FIREFIGHTER01,Emergency access,A,IT,9999-12-31,2026-11-28,0
+ITADMIN,IT shared admin,A,IT,9999-12-31,2026-11-30,0
+BATCH_FI,Finance batch jobs,B,IT,9999-12-31,,0
+TEMP_AUDIT,External auditor 2025,A,External,2025-12-31,2025-11-28,0
